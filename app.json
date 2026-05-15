@@ -7,6 +7,8 @@
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
     "newArchEnabled": true,
+    "scheme": "aura-purpura",
+    "main": "expo-router/entry",
     "splash": {
       "image": "./assets/splash-icon.png",
       "resizeMode": "contain",
@@ -25,6 +27,16 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-web-browser"
+    ],
+    "extra": {
+      "SUPABASE_URL": "https://lxirhluyuyemmvfvmlpo.supabase.co",
+      "SUPABASE_ANON_KEY": "sb_publishable_i7TDQx6x0XARmxqe3eQCfg_pZsn6mUE",
+      "LIVEKIT_URL": "wss://aura-purpura-v51d4ipz.livekit.cloud",
+      "LIVEKIT_API_KEY": "APICERbX7xsr6Jv"
     }
   }
 }
